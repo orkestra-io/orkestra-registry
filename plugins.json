@@ -1,0 +1,27 @@
+[
+    {
+      "name": "fs",
+      "repository": "orkestra-io/official-plugins",
+      "author": "Orkestra Team",
+      "description": "Fournit des nœuds pour interagir avec le système de fichiers local."
+    },
+    {
+      "name": "cmd",
+      "repository": "orkestra-io/official-plugins",
+      "author": "Orkestra Team",
+      "description": "Fournit un nœud pour exécuter des commandes shell locales."
+    },
+    {
+      "name": "docker",
+      "repository": "orkestra-io/official-plugins",
+      "author": "Orkestra Team",
+      "description": "Permet d'exécuter des commandes à l'intérieur de conteneurs Docker."
+    },
+    {
+      "name": "ssh",
+      "repository": "orkestra-io/official-plugins",
+      "author": "Orkestra Team",
+      "description": "Permet d'exécuter des commandes à distance via SSH."
+    }
+  ]
+  
